@@ -1,0 +1,6 @@
+a = int(input('Digite um valor '))
+print(35*'-')
+b = int(input('Digite outro valor '))
+print(35*'-')
+print('a soma entre {} e {} é igual a {}'.format(a,b,a+b))
+print(35*'-')
